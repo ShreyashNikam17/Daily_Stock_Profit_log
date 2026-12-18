@@ -22893,3 +22893,44 @@ Breakdown:
   SHOP: Prev=$164.23 → Yest=$164.23 | Δ $+0.00
   PFE: Prev=$27.96 → Yest=$27.96 | Δ $+0.00
 
+
+=== Profit Log: 2026-12-17 ===
+Total Value: $6799.39
+Total Profit/Loss: $-82.61
+Breakdown:
+  JNJ: Prev=$259.54 → Yest=$255.67 | Δ $-3.87
+  MRNA: Prev=$227.18 → Yest=$218.63 | Δ $-8.55
+  MSFT: Prev=$428.19 → Yest=$422.28 | Δ $-5.91
+  TSLA: Prev=$362.57 → Yest=$366.18 | Δ $+3.61
+  AMD: Prev=$408.50 → Yest=$415.79 | Δ $+7.29
+  SHOP: Prev=$164.23 → Yest=$168.52 | Δ $+4.29
+  BA: Prev=$151.17 → Yest=$150.17 | Δ $-1.00
+  PEP: Prev=$138.81 → Yest=$137.36 | Δ $-1.45
+  AMZN: Prev=$253.28 → Yest=$250.87 | Δ $-2.41
+  KO: Prev=$93.43 → Yest=$93.33 | Δ $-0.10
+  CSCO: Prev=$119.01 → Yest=$118.44 | Δ $-0.57
+  INTC: Prev=$51.86 → Yest=$51.32 | Δ $-0.54
+  NKE: Prev=$34.52 → Yest=$33.80 | Δ $-0.72
+  SBUX: Prev=$104.43 → Yest=$102.90 | Δ $-1.53
+  XOM: Prev=$151.23 → Yest=$146.63 | Δ $-4.60
+  ORCL: Prev=$98.60 → Yest=$108.32 | Δ $+9.72
+  UBER: Prev=$60.23 → Yest=$57.61 | Δ $-2.62
+  AAPL: Prev=$332.67 → Yest=$327.68 | Δ $-4.99
+  ADBE: Prev=$204.93 → Yest=$198.12 | Δ $-6.81
+  DIS: Prev=$132.21 → Yest=$128.72 | Δ $-3.49
+  QCOM: Prev=$148.35 → Yest=$145.98 | Δ $-2.37
+  WMT: Prev=$122.60 → Yest=$120.36 | Δ $-2.24
+  T: Prev=$22.55 → Yest=$22.30 | Δ $-0.25
+  NVDA: Prev=$123.62 → Yest=$119.22 | Δ $-4.40
+  PFE: Prev=$27.96 → Yest=$26.59 | Δ $-1.37
+  CRM: Prev=$164.50 → Yest=$161.10 | Δ $-3.40
+  BABA: Prev=$85.35 → Yest=$82.90 | Δ $-2.45
+  PYPL: Prev=$54.39 → Yest=$53.05 | Δ $-1.34
+  IBM: Prev=$270.75 → Yest=$265.64 | Δ $-5.11
+  META: Prev=$659.14 → Yest=$657.72 | Δ $-1.42
+  V: Prev=$428.69 → Yest=$417.06 | Δ $-11.63
+  NFLX: Prev=$59.41 → Yest=$58.57 | Δ $-0.84
+  MA: Prev=$656.65 → Yest=$639.88 | Δ $-16.77
+  GOOGL: Prev=$266.59 → Yest=$262.57 | Δ $-4.02
+  LYFT: Prev=$14.86 → Yest=$14.11 | Δ $-0.75
+
